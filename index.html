@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote-Generator</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Knewave&family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section id="quote">
+      <div class="container">
+        <div class="text-center p-5">
+          <h1 class="animate__animated animate__rubberBand fw-bolder">
+            Quote of the Day
+          </h1>
+          <p class="display-6 pb-5">
+            Press the button below to receive a random quote!
+          </p>
+
+          <div class="mt-5">
+            <button
+              type="button"
+              class="btn text-white"
+              onclick="displayQuote()"
+              id="quote-btn"
+            >
+              New Quote
+            </button>
+
+            <div id="new-quote" class="mt-4"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

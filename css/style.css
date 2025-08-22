@@ -1,0 +1,113 @@
+#quote {
+  background-image: linear-gradient(
+      rgba(255, 255, 255, 0.5),
+      rgba(255, 255, 255, 0.5)
+    ),
+    url(../image/SVG-Multiple-Background-Image.webp);
+  background-position: center center;
+  background-size: cover;
+  min-height: 100vh;
+  padding-top: 50px;
+}
+
+#quote h1 {
+  font-family: "Knewave", system-ui;
+  color: rgb(20, 72, 131);
+  font-size: 7rem;
+  padding-top: 1rem;
+}
+
+#quote p {
+  font-family: "Outfit", sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: rgb(93, 92, 94);
+}
+
+#quote button {
+  background-color: rgb(20, 72, 131);
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: 0 4px 15px rgba(20, 72, 131, 0.3);
+}
+
+#quote button:hover {
+  background-color: rgb(15, 60, 110);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(20, 72, 131, 0.4);
+}
+
+.cloud {
+  width: 90%;
+  max-width: 600px;
+  min-height: 200px;
+  background: #f2f9fe;
+  background: linear-gradient(135deg, #f2f9fe 0%, #d6f0fd 100%);
+  border-radius: 30px;
+  position: relative;
+  margin: 40px auto 20px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.cloud:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.shadow {
+  width: 90%;
+  max-width: 550px;
+  height: 20px;
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.1);
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(10px);
+}
+
+.quote-text {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: rgb(60, 60, 60);
+  line-height: 1.6;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.author-text {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: rgb(20, 72, 131);
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  #quote h1 {
+    font-size: 4rem;
+    padding-top: 2rem;
+  }
+
+  .cloud {
+    width: 95%;
+    padding: 20px;
+    margin: 30px auto 15px;
+  }
+
+  .quote-text {
+    font-size: 1.1rem;
+  }
+
+  .author-text {
+    font-size: 1rem;
+  }
+}
